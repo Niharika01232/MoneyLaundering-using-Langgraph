@@ -1,0 +1,54 @@
+{
+  "transaction": {
+    "amount": 9500,
+    "origin_country": "US",
+    "destination_country": "CA",
+    "parties": [
+      "retail_chain_inc"
+    ],
+    "timestamp": "2025-03-27T19:20:16.639571",
+    "documents": [
+      "Invoice #SMF-4587"
+    ],
+    "frequency": 8
+  },
+  "customer": {
+    "name": "James Smith",
+    "account_age_days": 120,
+    "transaction_history": [
+      {
+        "amount": 9200,
+        "timestamp": "2025-03-27T17:20:16.639571"
+      },
+      {
+        "amount": 9350,
+        "timestamp": "2025-03-27T15:20:16.639571"
+      }
+    ]
+  },
+  "risk_score": 15,
+  "alerts": [],
+  "investigation": {},
+  "llm_analysis": {
+    "document_risks": [
+      "DOCUMENT_REVIEW_REQUIRED"
+    ]
+  },
+  "risk_factors": [
+    "DOCUMENT_REVIEW_REQUIRED"
+  ],
+  "decision_path": [
+    "start",
+    "document_analysis",
+    "behavior_analysis",
+    "sanctions_check",
+    "pep_check",
+    "human_review"
+  ],
+  "documents": [
+    "Invoice #SMF-4587"
+  ],
+  "pep_status": false,
+  "sanction_hits": [],
+  "case_id": null
+}

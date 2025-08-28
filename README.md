@@ -42,43 +42,58 @@ The system implements a state-based graph workflow with these key components:
 
 1. Install dependencies:
 ```sh
-pip install langgraph langchain-groq
+pip install -r requirements.txt
 ```
 
-2. Set environment variables:
+2. Set environment variables (optional to enable LLM analysis):
 ```sh
-export GROQ_API_KEY=your_api_key_here
+export GOOGLE_API_KEY=your_api_key_here   # or OPENAI_API_KEY=... or GROQ_API_KEY=...
 ```
 
 3. Prepare data:
-- Add `sample_cases.json` to root directory
-- Match provided test case format
+- Ensure `sample_cases.json` is present (provided)
 
 ## 💻 Usage
 
+Programmatic usage snippet:
 ```python
-
 from aml_langgraph import run_analysis
 
-# Sample transaction
 transaction = {
     "amount": 9500,
     "origin_country": "US",
     "destination_country": "CA",
     "parties": ["retail_chain_inc"],
-    "timestamp": "2025-03-27T19:20:16.639571"
 }
+customer = {"name": "James Smith", "account_age_days": 120, "transaction_history": []}
 
-# Sample customer data
-customer = {
-    "name": "James Smith",
-    "account_age_days": 120,
-    "transaction_history": []
-}
-
-# Run analysis
-run_analysis(transaction, customer)
+result = run_analysis(transaction, customer)
+print(result)
 ```
+
+Command-line to run the full sample set:
+```sh
+python3 aml_langgraph.py
+```
+
+## 👮 Police Usage (Batch, Audit-Friendly)
+
+We provide a CLI tailored for law enforcement workflows.
+
+- Run all cases and produce per-case JSON plus a CSV summary:
+```sh
+python3 police_cli.py --cases sample_cases.json --outdir police_reports --summary summary.csv
+```
+
+- Outputs:
+  - Per-case JSON under `police_reports/`, file names include index and scenario
+  - `police_reports/summary.csv` containing:
+    - `run_id`, `run_timestamp`, `case_index`, `scenario`
+    - `risk_score`, `decision_path`, `reporting_status`, `case_id`, `pep_status`
+
+- Notes:
+  - If `GOOGLE_API_KEY` / `OPENAI_API_KEY` / `GROQ_API_KEY` is set, document analysis uses an LLM
+  - Without keys, the system runs in mock mode for LLM parts
 
 ## ⚙️ Configuration
 

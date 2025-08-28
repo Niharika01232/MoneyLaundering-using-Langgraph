@@ -1,0 +1,46 @@
+{
+  "transaction": {
+    "amount": 2000000,
+    "origin_country": "RU",
+    "destination_country": "IN",
+    "parties": [
+      "sanctioned_russian_bank",
+      "intermediary_ae"
+    ],
+    "timestamp": "2025-03-27T19:20:16.639571",
+    "intermediate_countries": [
+      "AE",
+      "TR"
+    ]
+  },
+  "customer": {
+    "name": "Mumbai Imports Ltd",
+    "account_age_days": 30,
+    "transaction_history": []
+  },
+  "risk_score": 0,
+  "alerts": [
+    "MISSING_DOCUMENTS"
+  ],
+  "investigation": {},
+  "llm_analysis": {},
+  "risk_factors": [
+    "HIGH_RISK_RU",
+    "TAX_HAVEN_AE"
+  ],
+  "decision_path": [
+    "start",
+    "geo_analysis",
+    "document_analysis",
+    "behavior_analysis",
+    "sanctions_check",
+    "sar_generation"
+  ],
+  "reporting_status": "SAR_FILED",
+  "documents": [],
+  "pep_status": null,
+  "sanction_hits": [
+    "sanctioned_russian_bank"
+  ],
+  "case_id": "3be232378def"
+}

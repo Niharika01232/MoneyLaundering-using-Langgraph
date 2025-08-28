@@ -1,0 +1,49 @@
+{
+  "transaction": {
+    "amount": 500000,
+    "origin_country": "NG",
+    "destination_country": "CH",
+    "parties": [
+      "gov_ministry_ng"
+    ],
+    "timestamp": "2025-03-27T19:20:16.639571",
+    "documents": [
+      "Contract NG-GOV-2024"
+    ]
+  },
+  "customer": {
+    "name": "Minister Adebayo Gov",
+    "account_age_days": 10,
+    "transaction_history": []
+  },
+  "risk_score": 70,
+  "alerts": [],
+  "investigation": {},
+  "llm_analysis": {
+    "document_risks": [
+      "SHELL_COMPANY"
+    ],
+    "edd_report": "Enhanced Due Diligence Analysis: PEP_HIGH_RISK"
+  },
+  "risk_factors": [
+    "SHELL_COMPANY",
+    "PEP_HIGH_RISK"
+  ],
+  "decision_path": [
+    "start",
+    "geo_analysis",
+    "document_analysis",
+    "behavior_analysis",
+    "sanctions_check",
+    "pep_check",
+    "enhanced_dd",
+    "sar_generation"
+  ],
+  "reporting_status": "SAR_FILED",
+  "documents": [
+    "Contract NG-GOV-2024"
+  ],
+  "pep_status": true,
+  "sanction_hits": [],
+  "case_id": "18c8c96ca529"
+}

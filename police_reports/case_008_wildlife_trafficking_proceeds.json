@@ -1,0 +1,45 @@
+{
+  "transaction": {
+    "amount": 350000,
+    "origin_country": "ZA",
+    "destination_country": "MY",
+    "parties": [
+      "african_wildlife_co"
+    ],
+    "timestamp": "2025-03-27T19:20:16.639571",
+    "documents": [
+      "Ivory Shipment Permit #IV-789"
+    ]
+  },
+  "customer": {
+    "name": "Malaysian Antiques Ltd",
+    "account_age_days": 45,
+    "transaction_history": []
+  },
+  "risk_score": 15,
+  "alerts": [],
+  "investigation": {},
+  "llm_analysis": {
+    "document_risks": [
+      "DOCUMENT_REVIEW_REQUIRED"
+    ]
+  },
+  "risk_factors": [
+    "DOCUMENT_REVIEW_REQUIRED"
+  ],
+  "decision_path": [
+    "start",
+    "geo_analysis",
+    "document_analysis",
+    "behavior_analysis",
+    "sanctions_check",
+    "pep_check",
+    "human_review"
+  ],
+  "documents": [
+    "Ivory Shipment Permit #IV-789"
+  ],
+  "pep_status": false,
+  "sanction_hits": [],
+  "case_id": null
+}

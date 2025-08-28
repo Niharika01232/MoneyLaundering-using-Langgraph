@@ -1,0 +1,38 @@
+{
+  "transaction": {
+    "amount": 150000,
+    "asset_type": "CRYPTO",
+    "crypto_details": {
+      "wallet_age_days": 3,
+      "mixer_used": true,
+      "cross_chain_swaps": 4
+    },
+    "timestamp": "2025-03-27T19:20:16.639571"
+  },
+  "customer": {
+    "name": "Blockchain Solutions Ltd",
+    "account_age_days": 30,
+    "transaction_history": []
+  },
+  "risk_score": 50,
+  "alerts": [],
+  "investigation": {},
+  "llm_analysis": {
+    "edd_report": "Enhanced Due Diligence Analysis: CRYPTO_RISK"
+  },
+  "risk_factors": [
+    "CRYPTO_MIXER",
+    "NEW_WALLET",
+    "CRYPTO_RISK"
+  ],
+  "decision_path": [
+    "start",
+    "crypto_analysis",
+    "enhanced_dd",
+    "human_review"
+  ],
+  "documents": [],
+  "pep_status": null,
+  "sanction_hits": [],
+  "case_id": null
+}

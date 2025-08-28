@@ -1,0 +1,43 @@
+{
+  "transaction": {
+    "amount": 250000,
+    "origin_country": "AE",
+    "destination_country": "LU",
+    "parties": [
+      "dubai_holdings"
+    ],
+    "timestamp": "2025-03-27T19:20:16.639571"
+  },
+  "customer": {
+    "name": "Luxembourg Investments LLC",
+    "account_age_days": 2,
+    "transaction_history": [
+      {
+        "amount": 300000,
+        "timestamp": "2025-03-27T07:20:16.639571"
+      }
+    ]
+  },
+  "risk_score": 10,
+  "alerts": [
+    "MISSING_DOCUMENTS"
+  ],
+  "investigation": {},
+  "llm_analysis": {},
+  "risk_factors": [
+    "TAX_HAVEN_AE"
+  ],
+  "decision_path": [
+    "start",
+    "geo_analysis",
+    "document_analysis",
+    "behavior_analysis",
+    "sanctions_check",
+    "pep_check",
+    "human_review"
+  ],
+  "documents": [],
+  "pep_status": false,
+  "sanction_hits": [],
+  "case_id": null
+}

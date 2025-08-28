@@ -402,7 +402,7 @@ app = workflow.compile()
 
 
 def run_analysis(transaction: dict, customer: dict):
-    """Execute AML workflow with formatted output"""
+    """Execute AML workflow with formatted output and return structured result"""
     initial_state = AMLState(
         transaction=transaction,
         customer=customer,
@@ -443,6 +443,8 @@ def run_analysis(transaction: dict, customer: dict):
     if "human_review" in result["decision_path"]:
         print("\n⚠️  Requires Human Review")
         print(f"   Deadline: {result.get('review_deadline', 'N/A')}")
+
+    return result
 
 
 # Load sample cases from JSON file
