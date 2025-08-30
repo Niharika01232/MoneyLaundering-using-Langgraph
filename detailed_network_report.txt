@@ -1,0 +1,155 @@
+================================================================================
+ENHANCED TRANSACTION NETWORK ANALYSIS REPORT
+================================================================================
+
+Report Generated: 2025-08-30 12:08:27
+Network Statistics:
+- Total Nodes: 6829
+- Total Edges: 14281
+- Person Nodes: 6320
+- Bank Nodes: 499
+- Country Nodes: 10
+
+TOP 20 HIGH-RISK ENTITIES:
+--------------------------------------------------
+ 1. Person_3226
+    Risk Score: 10.00/10
+    Total Amount: $9,960,204.83
+    Transactions: 5
+    Shell Companies: 16
+
+ 2. Person_7975
+    Risk Score: 10.00/10
+    Total Amount: $12,297,703.65
+    Transactions: 4
+    Shell Companies: 31
+
+ 3. Person_2517
+    Risk Score: 10.00/10
+    Total Amount: $7,411,650.18
+    Transactions: 2
+    Shell Companies: 13
+
+ 4. Person_4310
+    Risk Score: 10.00/10
+    Total Amount: $11,701,477.89
+    Transactions: 3
+    Shell Companies: 17
+
+ 5. Person_3269
+    Risk Score: 10.00/10
+    Total Amount: $6,361,100.52
+    Transactions: 2
+    Shell Companies: 12
+
+ 6. Person_778
+    Risk Score: 10.00/10
+    Total Amount: $14,342,023.65
+    Transactions: 4
+    Shell Companies: 27
+
+ 7. Person_5538
+    Risk Score: 10.00/10
+    Total Amount: $4,409,862.63
+    Transactions: 2
+    Shell Companies: 13
+
+ 8. Person_8463
+    Risk Score: 10.00/10
+    Total Amount: $6,550,438.89
+    Transactions: 2
+    Shell Companies: 10
+
+ 9. Person_6311
+    Risk Score: 10.00/10
+    Total Amount: $14,864,908.04
+    Transactions: 5
+    Shell Companies: 24
+
+10. Person_5
+    Risk Score: 10.00/10
+    Total Amount: $6,958,679.65
+    Transactions: 2
+    Shell Companies: 9
+
+11. Person_587
+    Risk Score: 10.00/10
+    Total Amount: $2,675,183.50
+    Transactions: 2
+    Shell Companies: 3
+
+12. Person_1879
+    Risk Score: 10.00/10
+    Total Amount: $6,115,994.50
+    Transactions: 2
+    Shell Companies: 9
+
+13. Person_160
+    Risk Score: 10.00/10
+    Total Amount: $3,747,602.56
+    Transactions: 1
+    Shell Companies: 7
+
+14. Person_7905
+    Risk Score: 10.00/10
+    Total Amount: $1,930,397.27
+    Transactions: 1
+    Shell Companies: 9
+
+15. Person_9688
+    Risk Score: 10.00/10
+    Total Amount: $4,291,183.23
+    Transactions: 1
+    Shell Companies: 7
+
+16. Person_9219
+    Risk Score: 10.00/10
+    Total Amount: $9,737,486.32
+    Transactions: 2
+    Shell Companies: 10
+
+17. Person_9853
+    Risk Score: 10.00/10
+    Total Amount: $9,462,401.17
+    Transactions: 3
+    Shell Companies: 10
+
+18. Person_8363
+    Risk Score: 10.00/10
+    Total Amount: $10,901,208.49
+    Transactions: 5
+    Shell Companies: 30
+
+19. Person_4033
+    Risk Score: 10.00/10
+    Total Amount: $3,211,305.42
+    Transactions: 2
+    Shell Companies: 7
+
+20. Person_943
+    Risk Score: 10.00/10
+    Total Amount: $4,688,572.21
+    Transactions: 1
+    Shell Companies: 6
+
+NETWORK HUBS (High Centrality):
+--------------------------------------------------
+ 1. India (country) - Centrality: 0.0650
+ 2. South Africa (country) - Centrality: 0.0647
+ 3. Russia (country) - Centrality: 0.0644
+ 4. Switzerland (country) - Centrality: 0.0630
+ 5. UK (country) - Centrality: 0.0625
+ 6. Brazil (country) - Centrality: 0.0621
+ 7. UAE (country) - Centrality: 0.0621
+ 8. USA (country) - Centrality: 0.0617
+ 9. China (country) - Centrality: 0.0617
+10. Singapore (country) - Centrality: 0.0617
+
+================================================================================
+INVESTIGATION RECOMMENDATIONS:
+================================================================================
+1. Focus on entities with risk scores >= 8.0
+2. Investigate network hubs with high centrality
+3. Monitor transactions involving multiple shell companies
+4. Analyze cross-border transaction patterns
+5. Review high-value transaction chains

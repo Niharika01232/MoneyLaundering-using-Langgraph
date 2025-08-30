@@ -1,0 +1,83 @@
+================================================================================
+MONEY LAUNDERING PATTERN DETECTION REPORT
+================================================================================
+
+Report Generated: 2025-08-30 11:16:34
+Dataset: Big_Black_Money_Dataset (1).csv
+Total Transactions: 10000
+
+HIGH-RISK ENTITIES (Top 10)
+----------------------------------------
+1. Person_7518
+   Risk Score: 9.50/10
+   Pattern Count: 1
+   Patterns: [9]
+
+2. Person_6350
+   Risk Score: 9.50/10
+   Pattern Count: 2
+   Patterns: [10, 7]
+
+3. Person_9273
+   Risk Score: 8.50/10
+   Pattern Count: 1
+   Patterns: [8]
+
+4. Person_7384
+   Risk Score: 8.50/10
+   Pattern Count: 2
+   Patterns: [8, 7]
+
+5. Person_9762
+   Risk Score: 8.50/10
+   Pattern Count: 1
+   Patterns: [8]
+
+6. Person_4929
+   Risk Score: 8.50/10
+   Pattern Count: 1
+   Patterns: [8]
+
+7. Person_8593
+   Risk Score: 8.50/10
+   Pattern Count: 1
+   Patterns: [8]
+
+8. Person_6048
+   Risk Score: 8.50/10
+   Pattern Count: 1
+   Patterns: [8]
+
+9. Person_4170
+   Risk Score: 8.50/10
+   Pattern Count: 1
+   Patterns: [8]
+
+10. Person_9386
+   Risk Score: 8.50/10
+   Pattern Count: 1
+   Patterns: [8]
+
+PATTERN DETECTION SUMMARY
+----------------------------------------
+Round-Tripping Patterns: 6
+Layering Patterns: 0
+Smurfing Patterns: 0
+Temporal Anomalies: 0
+Geographic Anomalies: 175
+
+INVESTIGATION RECOMMENDATIONS
+----------------------------------------
+Priority Investigations (177 entities):
+- Person_7518
+- Person_6350
+- Person_9273
+- Person_7384
+- Person_9762
+
+Recommended Actions:
+1. Freeze accounts of high-risk entities
+2. Investigate transaction chains for shell companies
+3. Monitor cross-border transfers to tax havens
+4. Analyze temporal patterns for rapid movement
+5. Review network connections for money laundering hubs

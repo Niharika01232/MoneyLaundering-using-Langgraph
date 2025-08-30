@@ -1,0 +1,2006 @@
+{
+  "metadata": {
+    "report_generated": "2025-08-30T11:20:53.425002",
+    "dataset_path": "Big_Black_Money_Dataset (1).csv",
+    "total_transactions": 10000,
+    "unique_entities": 6320,
+    "date_range": {
+      "start": "2013-01-01T00:00:00",
+      "end": "2014-02-21T15:00:00"
+    }
+  },
+  "risk_analysis": {
+    "high_risk_entities": [
+      {
+        "person": "Person_2052",
+        "risk_score": 10,
+        "pattern_count": 3,
+        "high_risk_patterns": 3,
+        "patterns": [
+          {
+            "type": "round_tripping",
+            "risk_score": 10,
+            "details": {
+              "person": "Person_2052",
+              "first_tx": {
+                "amount": 4599416.031564591,
+                "from_country": "Brazil",
+                "to_country": "UK",
+                "date": "2013-05-02 17:00:00",
+                "tx_id": "TX0000002922",
+                "bank": "Bank_41"
+              },
+              "second_tx": {
+                "amount": 4813247.7461524075,
+                "from_country": "UK",
+                "to_country": "Brazil",
+                "date": "2013-07-08 04:00:00",
+                "tx_id": "TX0000004517",
+                "bank": "Bank_90"
+              },
+              "time_gap_days": 66,
+              "amount_ratio": 0.9555743386035452,
+              "risk_score": 10,
+              "pattern_type": "round_tripping"
+            }
+          },
+          {
+            "type": "shell_company_patterns",
+            "risk_score": 10,
+            "details": {
+              "person": "Person_2052",
+              "shell_transactions": 2,
+              "total_amount": 7642369.060700409,
+              "shell_companies_involved": "4",
+              "transaction_ids": [
+                "TX0000000778",
+                "TX0000004517"
+              ],
+              "risk_score": 10,
+              "pattern_type": "shell_companies"
+            }
+          },
+          {
+            "type": "cross_border_anomalies",
+            "risk_score": 8,
+            "details": {
+              "person": "Person_2052",
+              "high_risk_transactions": 2,
+              "tax_haven_transactions": 0,
+              "total_amount": 7251183.770282032,
+              "countries_involved": [
+                "Singapore",
+                "UK",
+                "Switzerland"
+              ],
+              "risk_score": 8,
+              "pattern_type": "cross_border_anomalies"
+            }
+          }
+        ]
+      },
+      {
+        "person": "Person_6350",
+        "risk_score": 10,
+        "pattern_count": 3,
+        "high_risk_patterns": 3,
+        "patterns": [
+          {
+            "type": "round_tripping",
+            "risk_score": 10,
+            "details": {
+              "person": "Person_6350",
+              "first_tx": {
+                "amount": 3732928.780169571,
+                "from_country": "Switzerland",
+                "to_country": "USA",
+                "date": "2013-02-24 00:00:00",
+                "tx_id": "TX0000001297",
+                "bank": "Bank_200"
+              },
+              "second_tx": {
+                "amount": 4820719.389309466,
+                "from_country": "USA",
+                "to_country": "Switzerland",
+                "date": "2013-03-01 13:00:00",
+                "tx_id": "TX0000001430",
+                "bank": "Bank_430"
+              },
+              "time_gap_days": 5,
+              "amount_ratio": 0.7743509793264044,
+              "risk_score": 10,
+              "pattern_type": "round_tripping"
+            }
+          },
+          {
+            "type": "shell_company_patterns",
+            "risk_score": 10,
+            "details": {
+              "person": "Person_6350",
+              "shell_transactions": 3,
+              "total_amount": 11496899.511527222,
+              "shell_companies_involved": "12",
+              "transaction_ids": [
+                "TX0000001297",
+                "TX0000001430",
+                "TX0000002687"
+              ],
+              "risk_score": 10,
+              "pattern_type": "shell_companies"
+            }
+          },
+          {
+            "type": "cross_border_anomalies",
+            "risk_score": 8,
+            "details": {
+              "person": "Person_6350",
+              "high_risk_transactions": 2,
+              "tax_haven_transactions": 0,
+              "total_amount": 8553648.169479037,
+              "countries_involved": [
+                "USA",
+                "Switzerland"
+              ],
+              "risk_score": 8,
+              "pattern_type": "cross_border_anomalies"
+            }
+          }
+        ]
+      },
+      {
+        "person": "Person_9512",
+        "risk_score": 10,
+        "pattern_count": 2,
+        "high_risk_patterns": 2,
+        "patterns": [
+          {
+            "type": "round_tripping",
+            "risk_score": 10,
+            "details": {
+              "person": "Person_9512",
+              "first_tx": {
+                "amount": 4589528.900803117,
+                "from_country": "South Africa",
+                "to_country": "UK",
+                "date": "2013-03-30 23:00:00",
+                "tx_id": "TX0000002136",
+                "bank": "Bank_448"
+              },
+              "second_tx": {
+                "amount": 3399761.7183110015,
+                "from_country": "UK",
+                "to_country": "South Africa",
+                "date": "2013-05-02 14:00:00",
+                "tx_id": "TX0000002919",
+                "bank": "Bank_261"
+              },
+              "time_gap_days": 32,
+              "amount_ratio": 0.7407648566536057,
+              "risk_score": 10,
+              "pattern_type": "round_tripping"
+            }
+          },
+          {
+            "type": "shell_company_patterns",
+            "risk_score": 10,
+            "details": {
+              "person": "Person_9512",
+              "shell_transactions": 3,
+              "total_amount": 10667872.103638038,
+              "shell_companies_involved": "21",
+              "transaction_ids": [
+                "TX0000002136",
+                "TX0000002216",
+                "TX0000002919"
+              ],
+              "risk_score": 10,
+              "pattern_type": "shell_companies"
+            }
+          }
+        ]
+      },
+      {
+        "person": "Person_1101",
+        "risk_score": 10,
+        "pattern_count": 1,
+        "high_risk_patterns": 1,
+        "patterns": [
+          {
+            "type": "shell_company_patterns",
+            "risk_score": 10,
+            "details": {
+              "person": "Person_1101",
+              "shell_transactions": 2,
+              "total_amount": 8260464.7280025,
+              "shell_companies_involved": "6",
+              "transaction_ids": [
+                "TX0000000001",
+                "TX0000006754"
+              ],
+              "risk_score": 10,
+              "pattern_type": "shell_companies"
+            }
+          }
+        ]
+      },
+      {
+        "person": "Person_3226",
+        "risk_score": 10,
+        "pattern_count": 3,
+        "high_risk_patterns": 3,
+        "patterns": [
+          {
+            "type": "shell_company_patterns",
+            "risk_score": 10,
+            "details": {
+              "person": "Person_3226",
+              "shell_transactions": 5,
+              "total_amount": 9960204.834397566,
+              "shell_companies_involved": "16",
+              "transaction_ids": [
+                "TX0000000004",
+                "TX0000000104",
+                "TX0000003679",
+                "TX0000005568",
+                "TX0000007018"
+              ],
+              "risk_score": 10,
+              "pattern_type": "shell_companies"
+            }
+          },
+          {
+            "type": "temporal_anomalies",
+            "risk_score": 7,
+            "details": {
+              "person": "Person_3226",
+              "unusual_hour_transactions": 2,
+              "weekend_transactions": 2,
+              "total_transactions": 5,
+              "risk_score": 7,
+              "pattern_type": "temporal_anomalies"
+            }
+          },
+          {
+            "type": "amount_anomalies",
+            "risk_score": 9,
+            "details": {
+              "person": "Person_3226",
+              "transaction_count": 5,
+              "total_amount": 9960204.834397566,
+              "mean_amount": 1992040.966879513,
+              "std_amount": 1758143.6316008742,
+              "amount_variance": 0.8825840737376833,
+              "risk_score": 9,
+              "pattern_type": "amount_anomalies"
+            }
+          }
+        ]
+      },
+      {
+        "person": "Person_7975",
+        "risk_score": 10,
+        "pattern_count": 4,
+        "high_risk_patterns": 4,
+        "patterns": [
+          {
+            "type": "shell_company_patterns",
+            "risk_score": 10,
+            "details": {
+              "person": "Person_7975",
+              "shell_transactions": 4,
+              "total_amount": 12297703.649721641,
+              "shell_companies_involved": "31",
+              "transaction_ids": [
+                "TX0000000005",
+                "TX0000002153",
+                "TX0000004824",
+                "TX0000005576"
+              ],
+              "risk_score": 10,
+              "pattern_type": "shell_companies"
+            }
+          },
+          {
+            "type": "cross_border_anomalies",
+            "risk_score": 8,
+            "details": {
+              "person": "Person_7975",
+              "high_risk_transactions": 2,
+              "tax_haven_transactions": 0,
+              "total_amount": 7417784.822248009,
+              "countries_involved": [
+                "Singapore",
+                "China",
+                "UAE",
+                "Switzerland"
+              ],
+              "risk_score": 8,
+              "pattern_type": "cross_border_anomalies"
+            }
+          },
+          {
+            "type": "temporal_anomalies",
+            "risk_score": 7,
+            "details": {
+              "person": "Person_7975",
+              "unusual_hour_transactions": 2,
+              "weekend_transactions": 2,
+              "total_transactions": 4,
+              "risk_score": 7,
+              "pattern_type": "temporal_anomalies"
+            }
+          },
+          {
+            "type": "amount_anomalies",
+            "risk_score": 7,
+            "details": {
+              "person": "Person_7975",
+              "transaction_count": 4,
+              "total_amount": 12297703.649721641,
+              "mean_amount": 3074425.9124304103,
+              "std_amount": 1681366.3445774638,
+              "amount_variance": 0.5468879044310103,
+              "risk_score": 7,
+              "pattern_type": "amount_anomalies"
+            }
+          }
+        ]
+      },
+      {
+        "person": "Person_2517",
+        "risk_score": 10,
+        "pattern_count": 1,
+        "high_risk_patterns": 1,
+        "patterns": [
+          {
+            "type": "shell_company_patterns",
+            "risk_score": 10,
+            "details": {
+              "person": "Person_2517",
+              "shell_transactions": 2,
+              "total_amount": 7411650.1847443525,
+              "shell_companies_involved": "13",
+              "transaction_ids": [
+                "TX0000000007",
+                "TX0000001224"
+              ],
+              "risk_score": 10,
+              "pattern_type": "shell_companies"
+            }
+          }
+        ]
+      },
+      {
+        "person": "Person_4310",
+        "risk_score": 10,
+        "pattern_count": 1,
+        "high_risk_patterns": 1,
+        "patterns": [
+          {
+            "type": "shell_company_patterns",
+            "risk_score": 10,
+            "details": {
+              "person": "Person_4310",
+              "shell_transactions": 3,
+              "total_amount": 11701477.892115965,
+              "shell_companies_involved": "17",
+              "transaction_ids": [
+                "TX0000000008",
+                "TX0000003416",
+                "TX0000006792"
+              ],
+              "risk_score": 10,
+              "pattern_type": "shell_companies"
+            }
+          }
+        ]
+      },
+      {
+        "person": "Person_8955",
+        "risk_score": 10,
+        "pattern_count": 1,
+        "high_risk_patterns": 1,
+        "patterns": [
+          {
+            "type": "shell_company_patterns",
+            "risk_score": 10,
+            "details": {
+              "person": "Person_8955",
+              "shell_transactions": 2,
+              "total_amount": 1932668.238132942,
+              "shell_companies_involved": "8",
+              "transaction_ids": [
+                "TX0000000009",
+                "TX0000009213"
+              ],
+              "risk_score": 10,
+              "pattern_type": "shell_companies"
+            }
+          }
+        ]
+      },
+      {
+        "person": "Person_643",
+        "risk_score": 10,
+        "pattern_count": 1,
+        "high_risk_patterns": 1,
+        "patterns": [
+          {
+            "type": "shell_company_patterns",
+            "risk_score": 10,
+            "details": {
+              "person": "Person_643",
+              "shell_transactions": 2,
+              "total_amount": 3854833.249508578,
+              "shell_companies_involved": "11",
+              "transaction_ids": [
+                "TX0000000013",
+                "TX0000006365"
+              ],
+              "risk_score": 10,
+              "pattern_type": "shell_companies"
+            }
+          }
+        ]
+      },
+      {
+        "person": "Person_3269",
+        "risk_score": 10,
+        "pattern_count": 1,
+        "high_risk_patterns": 1,
+        "patterns": [
+          {
+            "type": "shell_company_patterns",
+            "risk_score": 10,
+            "details": {
+              "person": "Person_3269",
+              "shell_transactions": 2,
+              "total_amount": 6361100.5241459925,
+              "shell_companies_involved": "12",
+              "transaction_ids": [
+                "TX0000000014",
+                "TX0000009786"
+              ],
+              "risk_score": 10,
+              "pattern_type": "shell_companies"
+            }
+          }
+        ]
+      },
+      {
+        "person": "Person_778",
+        "risk_score": 10,
+        "pattern_count": 1,
+        "high_risk_patterns": 1,
+        "patterns": [
+          {
+            "type": "shell_company_patterns",
+            "risk_score": 10,
+            "details": {
+              "person": "Person_778",
+              "shell_transactions": 4,
+              "total_amount": 14342023.647385035,
+              "shell_companies_involved": "27",
+              "transaction_ids": [
+                "TX0000000015",
+                "TX0000001026",
+                "TX0000002388",
+                "TX0000008872"
+              ],
+              "risk_score": 10,
+              "pattern_type": "shell_companies"
+            }
+          }
+        ]
+      },
+      {
+        "person": "Person_5538",
+        "risk_score": 10,
+        "pattern_count": 1,
+        "high_risk_patterns": 1,
+        "patterns": [
+          {
+            "type": "shell_company_patterns",
+            "risk_score": 10,
+            "details": {
+              "person": "Person_5538",
+              "shell_transactions": 2,
+              "total_amount": 4409862.628172659,
+              "shell_companies_involved": "13",
+              "transaction_ids": [
+                "TX0000000016",
+                "TX0000008141"
+              ],
+              "risk_score": 10,
+              "pattern_type": "shell_companies"
+            }
+          }
+        ]
+      },
+      {
+        "person": "Person_8463",
+        "risk_score": 10,
+        "pattern_count": 1,
+        "high_risk_patterns": 1,
+        "patterns": [
+          {
+            "type": "shell_company_patterns",
+            "risk_score": 10,
+            "details": {
+              "person": "Person_8463",
+              "shell_transactions": 2,
+              "total_amount": 6550438.892581028,
+              "shell_companies_involved": "10",
+              "transaction_ids": [
+                "TX0000000017",
+                "TX0000005674"
+              ],
+              "risk_score": 10,
+              "pattern_type": "shell_companies"
+            }
+          }
+        ]
+      },
+      {
+        "person": "Person_2149",
+        "risk_score": 10,
+        "pattern_count": 1,
+        "high_risk_patterns": 1,
+        "patterns": [
+          {
+            "type": "shell_company_patterns",
+            "risk_score": 10,
+            "details": {
+              "person": "Person_2149",
+              "shell_transactions": 2,
+              "total_amount": 3332579.2638046574,
+              "shell_companies_involved": "8",
+              "transaction_ids": [
+                "TX0000000019",
+                "TX0000005634"
+              ],
+              "risk_score": 10,
+              "pattern_type": "shell_companies"
+            }
+          }
+        ]
+      },
+      {
+        "person": "Person_6311",
+        "risk_score": 10,
+        "pattern_count": 2,
+        "high_risk_patterns": 2,
+        "patterns": [
+          {
+            "type": "shell_company_patterns",
+            "risk_score": 10,
+            "details": {
+              "person": "Person_6311",
+              "shell_transactions": 5,
+              "total_amount": 14864908.03546259,
+              "shell_companies_involved": "24",
+              "transaction_ids": [
+                "TX0000000022",
+                "TX0000003843",
+                "TX0000005030",
+                "TX0000005815",
+                "TX0000008373"
+              ],
+              "risk_score": 10,
+              "pattern_type": "shell_companies"
+            }
+          },
+          {
+            "type": "amount_anomalies",
+            "risk_score": 7,
+            "details": {
+              "person": "Person_6311",
+              "transaction_count": 5,
+              "total_amount": 14864908.03546259,
+              "mean_amount": 2972981.607092518,
+              "std_amount": 1760391.7604264005,
+              "amount_variance": 0.5921300542952259,
+              "risk_score": 7,
+              "pattern_type": "amount_anomalies"
+            }
+          }
+        ]
+      },
+      {
+        "person": "Person_9762",
+        "risk_score": 10,
+        "pattern_count": 3,
+        "high_risk_patterns": 3,
+        "patterns": [
+          {
+            "type": "shell_company_patterns",
+            "risk_score": 10,
+            "details": {
+              "person": "Person_9762",
+              "shell_transactions": 2,
+              "total_amount": 1633975.4813390228,
+              "shell_companies_involved": "3",
+              "transaction_ids": [
+                "TX0000000023",
+                "TX0000009504"
+              ],
+              "risk_score": 10,
+              "pattern_type": "shell_companies"
+            }
+          },
+          {
+            "type": "cross_border_anomalies",
+            "risk_score": 9,
+            "details": {
+              "person": "Person_9762",
+              "high_risk_transactions": 3,
+              "tax_haven_transactions": 0,
+              "total_amount": 5414723.158980333,
+              "countries_involved": [
+                "Brazil",
+                "South Africa",
+                "India",
+                "Switzerland"
+              ],
+              "risk_score": 9,
+              "pattern_type": "cross_border_anomalies"
+            }
+          },
+          {
+            "type": "amount_anomalies",
+            "risk_score": 9,
+            "details": {
+              "person": "Person_9762",
+              "transaction_count": 3,
+              "total_amount": 5414723.158980333,
+              "mean_amount": 1804907.719660111,
+              "std_amount": 1718004.6725369357,
+              "amount_variance": 0.9518518059529711,
+              "risk_score": 9,
+              "pattern_type": "amount_anomalies"
+            }
+          }
+        ]
+      },
+      {
+        "person": "Person_5",
+        "risk_score": 10,
+        "pattern_count": 1,
+        "high_risk_patterns": 1,
+        "patterns": [
+          {
+            "type": "shell_company_patterns",
+            "risk_score": 10,
+            "details": {
+              "person": "Person_5",
+              "shell_transactions": 2,
+              "total_amount": 6958679.64630097,
+              "shell_companies_involved": "9",
+              "transaction_ids": [
+                "TX0000000024",
+                "TX0000007884"
+              ],
+              "risk_score": 10,
+              "pattern_type": "shell_companies"
+            }
+          }
+        ]
+      },
+      {
+        "person": "Person_587",
+        "risk_score": 10,
+        "pattern_count": 1,
+        "high_risk_patterns": 1,
+        "patterns": [
+          {
+            "type": "shell_company_patterns",
+            "risk_score": 10,
+            "details": {
+              "person": "Person_587",
+              "shell_transactions": 2,
+              "total_amount": 2675183.4952037632,
+              "shell_companies_involved": "3",
+              "transaction_ids": [
+                "TX0000000025",
+                "TX0000009298"
+              ],
+              "risk_score": 10,
+              "pattern_type": "shell_companies"
+            }
+          }
+        ]
+      },
+      {
+        "person": "Person_4729",
+        "risk_score": 10,
+        "pattern_count": 1,
+        "high_risk_patterns": 1,
+        "patterns": [
+          {
+            "type": "shell_company_patterns",
+            "risk_score": 10,
+            "details": {
+              "person": "Person_4729",
+              "shell_transactions": 2,
+              "total_amount": 1255157.9009997332,
+              "shell_companies_involved": "14",
+              "transaction_ids": [
+                "TX0000000027",
+                "TX0000006633"
+              ],
+              "risk_score": 10,
+              "pattern_type": "shell_companies"
+            }
+          }
+        ]
+      }
+    ],
+    "risk_distribution": {
+      "very_high_risk": 2332,
+      "high_risk": 4,
+      "medium_risk": 0,
+      "low_risk": 0
+    }
+  },
+  "pattern_detection": {
+    "round_tripping": 3,
+    "layering": 0,
+    "smurfing": 0,
+    "structuring": 0,
+    "shell_company_patterns": 2273,
+    "rapid_movement": 24,
+    "cross_border_anomalies": 505,
+    "temporal_anomalies": 224,
+    "amount_anomalies": 460
+  },
+  "clustering_analysis": {
+    "Cluster_0": {
+      "member_count": 850,
+      "members": [
+        "Person_1101",
+        "Person_2517",
+        "Person_643",
+        "Person_3269",
+        "Person_5538",
+        "Person_2149",
+        "Person_5",
+        "Person_587",
+        "Person_1879",
+        "Person_4729"
+      ]
+    },
+    "Cluster_1": {
+      "member_count": 6,
+      "members": [
+        "Person_4310",
+        "Person_5825",
+        "Person_1016",
+        "Person_9878",
+        "Person_1018",
+        "Person_5818"
+      ]
+    },
+    "Cluster_2": {
+      "member_count": 632,
+      "members": [
+        "Person_8955",
+        "Person_8463",
+        "Person_5269",
+        "Person_4033",
+        "Person_298",
+        "Person_9886",
+        "Person_1710",
+        "Person_7169",
+        "Person_2291",
+        "Person_4798"
+      ]
+    },
+    "Cluster_3": {
+      "member_count": 2,
+      "members": [
+        "Person_9762",
+        "Person_8175"
+      ]
+    },
+    "Cluster_4": {
+      "member_count": 19,
+      "members": [
+        "Person_9853",
+        "Person_6660",
+        "Person_7987",
+        "Person_4123",
+        "Person_2330",
+        "Person_9731",
+        "Person_8354",
+        "Person_6465",
+        "Person_2427",
+        "Person_2558"
+      ]
+    },
+    "Cluster_5": {
+      "member_count": 4,
+      "members": [
+        "Person_4599",
+        "Person_5001",
+        "Person_924",
+        "Person_4478"
+      ]
+    },
+    "Cluster_6": {
+      "member_count": 109,
+      "members": [
+        "Person_1172",
+        "Person_9009",
+        "Person_6663",
+        "Person_9659",
+        "Person_7580",
+        "Person_1610",
+        "Person_2904",
+        "Person_4880",
+        "Person_6918",
+        "Person_9441"
+      ]
+    },
+    "Cluster_7": {
+      "member_count": 41,
+      "members": [
+        "Person_3900",
+        "Person_2334",
+        "Person_7143",
+        "Person_2820",
+        "Person_3519",
+        "Person_9226",
+        "Person_6268",
+        "Person_3064",
+        "Person_6139",
+        "Person_3249"
+      ]
+    },
+    "Cluster_8": {
+      "member_count": 3,
+      "members": [
+        "Person_9544",
+        "Person_6436",
+        "Person_9857"
+      ]
+    },
+    "Cluster_9": {
+      "member_count": 2,
+      "members": [
+        "Person_981",
+        "Person_6479"
+      ]
+    },
+    "Cluster_10": {
+      "member_count": 3,
+      "members": [
+        "Person_2439",
+        "Person_5592",
+        "Person_1391"
+      ]
+    },
+    "Cluster_11": {
+      "member_count": 2,
+      "members": [
+        "Person_2660",
+        "Person_862"
+      ]
+    },
+    "Cluster_12": {
+      "member_count": 14,
+      "members": [
+        "Person_4435",
+        "Person_2000",
+        "Person_1145",
+        "Person_3364",
+        "Person_5788",
+        "Person_9529",
+        "Person_6834",
+        "Person_9998",
+        "Person_5245",
+        "Person_6119"
+      ]
+    },
+    "Cluster_13": {
+      "member_count": 13,
+      "members": [
+        "Person_2910",
+        "Person_239",
+        "Person_812",
+        "Person_7683",
+        "Person_1864",
+        "Person_5800",
+        "Person_5114",
+        "Person_3600",
+        "Person_1516",
+        "Person_1352"
+      ]
+    },
+    "Cluster_14": {
+      "member_count": 5,
+      "members": [
+        "Person_9769",
+        "Person_3770",
+        "Person_6914",
+        "Person_3909",
+        "Person_2966"
+      ]
+    },
+    "Cluster_15": {
+      "member_count": 19,
+      "members": [
+        "Person_3663",
+        "Person_9389",
+        "Person_9092",
+        "Person_1143",
+        "Person_9498",
+        "Person_9603",
+        "Person_4028",
+        "Person_4282",
+        "Person_5763",
+        "Person_721"
+      ]
+    },
+    "Cluster_16": {
+      "member_count": 3,
+      "members": [
+        "Person_3803",
+        "Person_2480",
+        "Person_6622"
+      ]
+    },
+    "Cluster_17": {
+      "member_count": 2,
+      "members": [
+        "Person_9023",
+        "Person_9031"
+      ]
+    },
+    "Cluster_18": {
+      "member_count": 3,
+      "members": [
+        "Person_1354",
+        "Person_9437",
+        "Person_9474"
+      ]
+    },
+    "Cluster_19": {
+      "member_count": 2,
+      "members": [
+        "Person_6948",
+        "Person_864"
+      ]
+    },
+    "Cluster_20": {
+      "member_count": 3,
+      "members": [
+        "Person_736",
+        "Person_8948",
+        "Person_1222"
+      ]
+    },
+    "Cluster_21": {
+      "member_count": 20,
+      "members": [
+        "Person_6",
+        "Person_1741",
+        "Person_789",
+        "Person_2844",
+        "Person_6837",
+        "Person_1333",
+        "Person_850",
+        "Person_5571",
+        "Person_515",
+        "Person_5097"
+      ]
+    },
+    "Cluster_22": {
+      "member_count": 7,
+      "members": [
+        "Person_860",
+        "Person_1340",
+        "Person_1863",
+        "Person_6154",
+        "Person_6580",
+        "Person_1602",
+        "Person_913"
+      ]
+    },
+    "Cluster_23": {
+      "member_count": 2,
+      "members": [
+        "Person_8666",
+        "Person_5960"
+      ]
+    },
+    "Cluster_24": {
+      "member_count": 4,
+      "members": [
+        "Person_2833",
+        "Person_9420",
+        "Person_4099",
+        "Person_3615"
+      ]
+    },
+    "Cluster_25": {
+      "member_count": 2,
+      "members": [
+        "Person_8952",
+        "Person_6678"
+      ]
+    },
+    "Cluster_26": {
+      "member_count": 2,
+      "members": [
+        "Person_7606",
+        "Person_9889"
+      ]
+    },
+    "Cluster_27": {
+      "member_count": 5,
+      "members": [
+        "Person_2810",
+        "Person_9044",
+        "Person_8090",
+        "Person_7831",
+        "Person_148"
+      ]
+    },
+    "Cluster_28": {
+      "member_count": 5,
+      "members": [
+        "Person_3999",
+        "Person_4725",
+        "Person_8428",
+        "Person_7965",
+        "Person_851"
+      ]
+    },
+    "Cluster_29": {
+      "member_count": 2,
+      "members": [
+        "Person_8772",
+        "Person_3614"
+      ]
+    },
+    "Cluster_30": {
+      "member_count": 3,
+      "members": [
+        "Person_6699",
+        "Person_4894",
+        "Person_5593"
+      ]
+    },
+    "Cluster_31": {
+      "member_count": 2,
+      "members": [
+        "Person_9452",
+        "Person_5658"
+      ]
+    },
+    "Cluster_32": {
+      "member_count": 6,
+      "members": [
+        "Person_753",
+        "Person_4498",
+        "Person_977",
+        "Person_8628",
+        "Person_2985",
+        "Person_7603"
+      ]
+    },
+    "Cluster_33": {
+      "member_count": 2,
+      "members": [
+        "Person_4229",
+        "Person_9826"
+      ]
+    },
+    "Cluster_34": {
+      "member_count": 3,
+      "members": [
+        "Person_122",
+        "Person_7537",
+        "Person_3635"
+      ]
+    },
+    "Cluster_35": {
+      "member_count": 3,
+      "members": [
+        "Person_9789",
+        "Person_6932",
+        "Person_6362"
+      ]
+    },
+    "Cluster_36": {
+      "member_count": 2,
+      "members": [
+        "Person_1765",
+        "Person_6151"
+      ]
+    },
+    "Cluster_37": {
+      "member_count": 12,
+      "members": [
+        "Person_6456",
+        "Person_133",
+        "Person_5848",
+        "Person_1091",
+        "Person_3538",
+        "Person_431",
+        "Person_1629",
+        "Person_2129",
+        "Person_2766",
+        "Person_2161"
+      ]
+    },
+    "Cluster_38": {
+      "member_count": 5,
+      "members": [
+        "Person_5622",
+        "Person_7125",
+        "Person_8157",
+        "Person_9548",
+        "Person_7496"
+      ]
+    },
+    "Cluster_39": {
+      "member_count": 3,
+      "members": [
+        "Person_1211",
+        "Person_3995",
+        "Person_4918"
+      ]
+    },
+    "Cluster_40": {
+      "member_count": 2,
+      "members": [
+        "Person_9195",
+        "Person_6285"
+      ]
+    },
+    "Cluster_41": {
+      "member_count": 4,
+      "members": [
+        "Person_3123",
+        "Person_214",
+        "Person_877",
+        "Person_4766"
+      ]
+    },
+    "Cluster_42": {
+      "member_count": 6,
+      "members": [
+        "Person_5318",
+        "Person_7896",
+        "Person_9695",
+        "Person_3177",
+        "Person_9205",
+        "Person_1451"
+      ]
+    },
+    "Cluster_43": {
+      "member_count": 2,
+      "members": [
+        "Person_4483",
+        "Person_6071"
+      ]
+    },
+    "Cluster_44": {
+      "member_count": 2,
+      "members": [
+        "Person_8418",
+        "Person_3935"
+      ]
+    },
+    "Cluster_45": {
+      "member_count": 2,
+      "members": [
+        "Person_6481",
+        "Person_1705"
+      ]
+    },
+    "Cluster_46": {
+      "member_count": 2,
+      "members": [
+        "Person_2819",
+        "Person_1758"
+      ]
+    },
+    "Cluster_47": {
+      "member_count": 2,
+      "members": [
+        "Person_7958",
+        "Person_3022"
+      ]
+    },
+    "Cluster_48": {
+      "member_count": 4,
+      "members": [
+        "Person_7872",
+        "Person_691",
+        "Person_8694",
+        "Person_5744"
+      ]
+    },
+    "Cluster_49": {
+      "member_count": 5,
+      "members": [
+        "Person_1156",
+        "Person_8222",
+        "Person_9292",
+        "Person_9562",
+        "Person_5489"
+      ]
+    },
+    "Cluster_50": {
+      "member_count": 2,
+      "members": [
+        "Person_1452",
+        "Person_9453"
+      ]
+    },
+    "Cluster_51": {
+      "member_count": 2,
+      "members": [
+        "Person_1750",
+        "Person_1378"
+      ]
+    },
+    "Cluster_52": {
+      "member_count": 6,
+      "members": [
+        "Person_6044",
+        "Person_4878",
+        "Person_4169",
+        "Person_5758",
+        "Person_1402",
+        "Person_9405"
+      ]
+    },
+    "Cluster_53": {
+      "member_count": 2,
+      "members": [
+        "Person_9570",
+        "Person_8593"
+      ]
+    },
+    "Cluster_54": {
+      "member_count": 2,
+      "members": [
+        "Person_8847",
+        "Person_5557"
+      ]
+    },
+    "Cluster_55": {
+      "member_count": 2,
+      "members": [
+        "Person_3836",
+        "Person_2982"
+      ]
+    },
+    "Cluster_56": {
+      "member_count": 2,
+      "members": [
+        "Person_7793",
+        "Person_7751"
+      ]
+    },
+    "Cluster_57": {
+      "member_count": 10,
+      "members": [
+        "Person_572",
+        "Person_9740",
+        "Person_4665",
+        "Person_2352",
+        "Person_6585",
+        "Person_6625",
+        "Person_3915",
+        "Person_9671",
+        "Person_2212",
+        "Person_5330"
+      ]
+    },
+    "Cluster_58": {
+      "member_count": 2,
+      "members": [
+        "Person_9350",
+        "Person_325"
+      ]
+    },
+    "Cluster_59": {
+      "member_count": 3,
+      "members": [
+        "Person_1351",
+        "Person_8542",
+        "Person_3042"
+      ]
+    },
+    "Cluster_60": {
+      "member_count": 2,
+      "members": [
+        "Person_6864",
+        "Person_5037"
+      ]
+    },
+    "Cluster_61": {
+      "member_count": 2,
+      "members": [
+        "Person_5087",
+        "Person_130"
+      ]
+    },
+    "Cluster_62": {
+      "member_count": 14,
+      "members": [
+        "Person_154",
+        "Person_5938",
+        "Person_5407",
+        "Person_6350",
+        "Person_425",
+        "Person_4137",
+        "Person_3333",
+        "Person_7475",
+        "Person_2187",
+        "Person_4877"
+      ]
+    },
+    "Cluster_63": {
+      "member_count": 3,
+      "members": [
+        "Person_2616",
+        "Person_622",
+        "Person_4971"
+      ]
+    },
+    "Cluster_64": {
+      "member_count": 3,
+      "members": [
+        "Person_2881",
+        "Person_9017",
+        "Person_493"
+      ]
+    },
+    "Cluster_65": {
+      "member_count": 2,
+      "members": [
+        "Person_5078",
+        "Person_5720"
+      ]
+    },
+    "Cluster_66": {
+      "member_count": 2,
+      "members": [
+        "Person_204",
+        "Person_8794"
+      ]
+    },
+    "Cluster_67": {
+      "member_count": 3,
+      "members": [
+        "Person_642",
+        "Person_984",
+        "Person_1194"
+      ]
+    },
+    "Cluster_68": {
+      "member_count": 2,
+      "members": [
+        "Person_1271",
+        "Person_5468"
+      ]
+    },
+    "Cluster_69": {
+      "member_count": 3,
+      "members": [
+        "Person_2310",
+        "Person_7306",
+        "Person_4013"
+      ]
+    },
+    "Cluster_70": {
+      "member_count": 2,
+      "members": [
+        "Person_9987",
+        "Person_7943"
+      ]
+    },
+    "Cluster_71": {
+      "member_count": 4,
+      "members": [
+        "Person_2647",
+        "Person_4696",
+        "Person_942",
+        "Person_2472"
+      ]
+    },
+    "Cluster_72": {
+      "member_count": 4,
+      "members": [
+        "Person_9542",
+        "Person_3646",
+        "Person_8502",
+        "Person_6390"
+      ]
+    },
+    "Cluster_73": {
+      "member_count": 3,
+      "members": [
+        "Person_1473",
+        "Person_5321",
+        "Person_7232"
+      ]
+    },
+    "Cluster_74": {
+      "member_count": 2,
+      "members": [
+        "Person_5027",
+        "Person_6408"
+      ]
+    },
+    "Cluster_75": {
+      "member_count": 8,
+      "members": [
+        "Person_2589",
+        "Person_2743",
+        "Person_8122",
+        "Person_1151",
+        "Person_8355",
+        "Person_4038",
+        "Person_6515",
+        "Person_6730"
+      ]
+    },
+    "Cluster_76": {
+      "member_count": 4,
+      "members": [
+        "Person_756",
+        "Person_5127",
+        "Person_6607",
+        "Person_8771"
+      ]
+    },
+    "Cluster_77": {
+      "member_count": 2,
+      "members": [
+        "Person_7258",
+        "Person_7692"
+      ]
+    },
+    "Cluster_78": {
+      "member_count": 3,
+      "members": [
+        "Person_6347",
+        "Person_3518",
+        "Person_3091"
+      ]
+    },
+    "Cluster_79": {
+      "member_count": 4,
+      "members": [
+        "Person_111",
+        "Person_4687",
+        "Person_2428",
+        "Person_1536"
+      ]
+    },
+    "Cluster_80": {
+      "member_count": 2,
+      "members": [
+        "Person_5070",
+        "Person_563"
+      ]
+    },
+    "Cluster_81": {
+      "member_count": 2,
+      "members": [
+        "Person_853",
+        "Person_1266"
+      ]
+    },
+    "Cluster_82": {
+      "member_count": 2,
+      "members": [
+        "Person_6854",
+        "Person_1965"
+      ]
+    },
+    "Cluster_83": {
+      "member_count": 4,
+      "members": [
+        "Person_2226",
+        "Person_4863",
+        "Person_5738",
+        "Person_2577"
+      ]
+    },
+    "Cluster_84": {
+      "member_count": 5,
+      "members": [
+        "Person_9699",
+        "Person_4495",
+        "Person_3435",
+        "Person_6741",
+        "Person_662"
+      ]
+    },
+    "Cluster_85": {
+      "member_count": 2,
+      "members": [
+        "Person_1718",
+        "Person_56"
+      ]
+    },
+    "Cluster_86": {
+      "member_count": 2,
+      "members": [
+        "Person_171",
+        "Person_518"
+      ]
+    },
+    "Cluster_87": {
+      "member_count": 6,
+      "members": [
+        "Person_7909",
+        "Person_9375",
+        "Person_6715",
+        "Person_2573",
+        "Person_5655",
+        "Person_3985"
+      ]
+    },
+    "Cluster_88": {
+      "member_count": 2,
+      "members": [
+        "Person_6127",
+        "Person_820"
+      ]
+    },
+    "Cluster_89": {
+      "member_count": 3,
+      "members": [
+        "Person_6244",
+        "Person_2843",
+        "Person_7819"
+      ]
+    },
+    "Cluster_90": {
+      "member_count": 4,
+      "members": [
+        "Person_6404",
+        "Person_639",
+        "Person_3110",
+        "Person_6689"
+      ]
+    },
+    "Cluster_91": {
+      "member_count": 2,
+      "members": [
+        "Person_1982",
+        "Person_1327"
+      ]
+    },
+    "Cluster_92": {
+      "member_count": 2,
+      "members": [
+        "Person_1245",
+        "Person_9821"
+      ]
+    },
+    "Cluster_93": {
+      "member_count": 3,
+      "members": [
+        "Person_8030",
+        "Person_3254",
+        "Person_7515"
+      ]
+    },
+    "Cluster_94": {
+      "member_count": 2,
+      "members": [
+        "Person_6650",
+        "Person_2379"
+      ]
+    },
+    "Cluster_95": {
+      "member_count": 2,
+      "members": [
+        "Person_6942",
+        "Person_1038"
+      ]
+    },
+    "Cluster_96": {
+      "member_count": 4,
+      "members": [
+        "Person_2953",
+        "Person_8933",
+        "Person_534",
+        "Person_5588"
+      ]
+    },
+    "Cluster_97": {
+      "member_count": 2,
+      "members": [
+        "Person_6643",
+        "Person_2604"
+      ]
+    },
+    "Cluster_98": {
+      "member_count": 2,
+      "members": [
+        "Person_501",
+        "Person_6290"
+      ]
+    },
+    "Cluster_99": {
+      "member_count": 7,
+      "members": [
+        "Person_8721",
+        "Person_5998",
+        "Person_352",
+        "Person_110",
+        "Person_3904",
+        "Person_4934",
+        "Person_2830"
+      ]
+    },
+    "Cluster_100": {
+      "member_count": 4,
+      "members": [
+        "Person_5574",
+        "Person_7798",
+        "Person_1786",
+        "Person_5191"
+      ]
+    },
+    "Cluster_101": {
+      "member_count": 2,
+      "members": [
+        "Person_8680",
+        "Person_9827"
+      ]
+    },
+    "Cluster_102": {
+      "member_count": 4,
+      "members": [
+        "Person_2722",
+        "Person_5181",
+        "Person_2606",
+        "Person_8005"
+      ]
+    },
+    "Cluster_103": {
+      "member_count": 2,
+      "members": [
+        "Person_4288",
+        "Person_1467"
+      ]
+    },
+    "Cluster_104": {
+      "member_count": 4,
+      "members": [
+        "Person_3455",
+        "Person_3055",
+        "Person_5546",
+        "Person_8867"
+      ]
+    },
+    "Cluster_105": {
+      "member_count": 3,
+      "members": [
+        "Person_3977",
+        "Person_5018",
+        "Person_5862"
+      ]
+    },
+    "Cluster_106": {
+      "member_count": 2,
+      "members": [
+        "Person_4726",
+        "Person_6633"
+      ]
+    },
+    "Cluster_107": {
+      "member_count": 2,
+      "members": [
+        "Person_2321",
+        "Person_9311"
+      ]
+    },
+    "Cluster_108": {
+      "member_count": 2,
+      "members": [
+        "Person_8027",
+        "Person_6893"
+      ]
+    },
+    "Cluster_109": {
+      "member_count": 2,
+      "members": [
+        "Person_5500",
+        "Person_7324"
+      ]
+    },
+    "Cluster_110": {
+      "member_count": 3,
+      "members": [
+        "Person_2382",
+        "Person_8245",
+        "Person_8715"
+      ]
+    },
+    "Cluster_111": {
+      "member_count": 2,
+      "members": [
+        "Person_9536",
+        "Person_4457"
+      ]
+    },
+    "Cluster_112": {
+      "member_count": 2,
+      "members": [
+        "Person_7492",
+        "Person_4938"
+      ]
+    },
+    "Cluster_113": {
+      "member_count": 2,
+      "members": [
+        "Person_8855",
+        "Person_1804"
+      ]
+    },
+    "Cluster_114": {
+      "member_count": 2,
+      "members": [
+        "Person_5099",
+        "Person_5864"
+      ]
+    },
+    "Cluster_115": {
+      "member_count": 4,
+      "members": [
+        "Person_5542",
+        "Person_7461",
+        "Person_2543",
+        "Person_4833"
+      ]
+    },
+    "Cluster_116": {
+      "member_count": 4,
+      "members": [
+        "Person_3973",
+        "Person_5320",
+        "Person_6442",
+        "Person_5288"
+      ]
+    },
+    "Cluster_117": {
+      "member_count": 2,
+      "members": [
+        "Person_4637",
+        "Person_7666"
+      ]
+    },
+    "Cluster_118": {
+      "member_count": 4,
+      "members": [
+        "Person_2509",
+        "Person_5644",
+        "Person_7166",
+        "Person_5827"
+      ]
+    },
+    "Cluster_119": {
+      "member_count": 2,
+      "members": [
+        "Person_630",
+        "Person_4010"
+      ]
+    },
+    "Cluster_120": {
+      "member_count": 2,
+      "members": [
+        "Person_5310",
+        "Person_359"
+      ]
+    },
+    "Cluster_121": {
+      "member_count": 2,
+      "members": [
+        "Person_6790",
+        "Person_9532"
+      ]
+    },
+    "Cluster_122": {
+      "member_count": 2,
+      "members": [
+        "Person_6384",
+        "Person_8573"
+      ]
+    },
+    "Cluster_123": {
+      "member_count": 2,
+      "members": [
+        "Person_7858",
+        "Person_1544"
+      ]
+    },
+    "Cluster_124": {
+      "member_count": 2,
+      "members": [
+        "Person_807",
+        "Person_2874"
+      ]
+    },
+    "Cluster_125": {
+      "member_count": 2,
+      "members": [
+        "Person_9105",
+        "Person_906"
+      ]
+    },
+    "Cluster_126": {
+      "member_count": 2,
+      "members": [
+        "Person_7628",
+        "Person_3792"
+      ]
+    },
+    "Cluster_127": {
+      "member_count": 2,
+      "members": [
+        "Person_1924",
+        "Person_6337"
+      ]
+    },
+    "Cluster_128": {
+      "member_count": 3,
+      "members": [
+        "Person_5253",
+        "Person_9338",
+        "Person_2710"
+      ]
+    },
+    "Cluster_129": {
+      "member_count": 3,
+      "members": [
+        "Person_3500",
+        "Person_4326",
+        "Person_1675"
+      ]
+    },
+    "Cluster_130": {
+      "member_count": 3,
+      "members": [
+        "Person_7366",
+        "Person_3477",
+        "Person_8496"
+      ]
+    },
+    "Cluster_131": {
+      "member_count": 2,
+      "members": [
+        "Person_1742",
+        "Person_5663"
+      ]
+    },
+    "Cluster_132": {
+      "member_count": 2,
+      "members": [
+        "Person_8999",
+        "Person_1938"
+      ]
+    },
+    "Cluster_133": {
+      "member_count": 2,
+      "members": [
+        "Person_5395",
+        "Person_5620"
+      ]
+    },
+    "Cluster_134": {
+      "member_count": 2,
+      "members": [
+        "Person_1079",
+        "Person_119"
+      ]
+    },
+    "Cluster_135": {
+      "member_count": 2,
+      "members": [
+        "Person_3038",
+        "Person_6095"
+      ]
+    },
+    "Cluster_136": {
+      "member_count": 2,
+      "members": [
+        "Person_4949",
+        "Person_9282"
+      ]
+    },
+    "Cluster_137": {
+      "member_count": 3,
+      "members": [
+        "Person_6641",
+        "Person_2560",
+        "Person_7290"
+      ]
+    },
+    "Cluster_138": {
+      "member_count": 2,
+      "members": [
+        "Person_3929",
+        "Person_4347"
+      ]
+    },
+    "Cluster_139": {
+      "member_count": 2,
+      "members": [
+        "Person_8277",
+        "Person_3240"
+      ]
+    },
+    "Cluster_140": {
+      "member_count": 2,
+      "members": [
+        "Person_1698",
+        "Person_3771"
+      ]
+    },
+    "Cluster_141": {
+      "member_count": 2,
+      "members": [
+        "Person_7134",
+        "Person_5423"
+      ]
+    },
+    "Cluster_142": {
+      "member_count": 2,
+      "members": [
+        "Person_2217",
+        "Person_6078"
+      ]
+    },
+    "Cluster_143": {
+      "member_count": 2,
+      "members": [
+        "Person_6204",
+        "Person_8608"
+      ]
+    },
+    "Cluster_144": {
+      "member_count": 2,
+      "members": [
+        "Person_9196",
+        "Person_3242"
+      ]
+    },
+    "Cluster_145": {
+      "member_count": 2,
+      "members": [
+        "Person_2673",
+        "Person_5009"
+      ]
+    },
+    "Cluster_146": {
+      "member_count": 2,
+      "members": [
+        "Person_9744",
+        "Person_9096"
+      ]
+    }
+  },
+  "investigation_priorities": {
+    "immediate_action": [
+      "Person_2052",
+      "Person_6350",
+      "Person_9512",
+      "Person_1101",
+      "Person_3226"
+    ],
+    "high_priority": [],
+    "monitoring": []
+  }
+}
